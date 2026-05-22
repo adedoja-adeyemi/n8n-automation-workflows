@@ -1,0 +1,1092 @@
+{
+  "name": "Gym Membership Management",
+  "nodes": [
+    {
+      "parameters": {
+        "sendTo": "={{ $json.fields.Email }}",
+        "subject": "Welcome to the Gym! 🏋️",
+        "message": "=<!DOCTYPE html>\n<html>\n<body style=\"margin:0;padding:0;background-color:#f4f4f4;font-family:Arial,sans-serif;\">\n  <table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" style=\"background-color:#f4f4f4;padding:30px 0;\">\n    <tr>\n      <td align=\"center\">\n        <table width=\"600\" cellpadding=\"0\" cellspacing=\"0\" style=\"background-color:#ffffff;border-radius:12px;overflow:hidden;box-shadow:0 4px 20px rgba(0,0,0,0.1);\">\n          <!-- Header -->\n          <tr>\n            <td style=\"background:linear-gradient(135deg,#028A0F,#014D06);padding:40px 30px;text-align:center;\">\n              <h1 style=\"color:#ffffff;margin:0;font-size:28px;letter-spacing:2px;\">⚡ SUPA ENERGY GYM</h1>\n              <p style=\"color:rgba(255,255,255,0.85);margin:8px 0 0;font-size:14px;letter-spacing:1px;\">MEMBERSHIP CONFIRMATION</p>\n            </td>\n          </tr>\n\n          <!-- Welcome Banner -->\n          <tr>\n            <td style=\"background:#0a0a0a;padding:20px 30px;text-align:center;\">\n              <p style=\"color:#028A0F;margin:0;font-size:16px;font-weight:bold;letter-spacing:1px;\">💪 YOU'RE OFFICIALLY A MEMBER!</p>\n            </td>\n          </tr>\n\n          <!-- Body -->\n          <tr>\n            <td style=\"padding:40px 30px;\">\n              <p style=\"color:#333;font-size:16px;margin:0 0 16px;\">Dear <strong>{{ $json.fields['Full Name'] }}</strong>,</p>\n              <p style=\"color:#555;font-size:15px;line-height:1.7;margin:0 0 20px;\">Welcome to the <strong>Supa Energy Gym</strong> family! Your membership has been successfully activated and we are thrilled to have you on board.</p>\n\n              <!-- Membership Details Card -->\n              <table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" style=\"background:#f9f9f9;border-radius:10px;border:1px solid #eee;margin-bottom:24px;\">\n                <tr>\n                  <td style=\"padding:20px 24px;\">\n                    <p style=\"margin:0 0 14px;font-size:14px;font-weight:bold;color:#028A0F;letter-spacing:1px;text-transform:uppercase;\">Membership Details</p>\n                    <table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\">\n                      <tr>\n                        <td style=\"padding:8px 0;border-bottom:1px solid #eee;color:#777;font-size:14px;\">📋 Plan</td>\n                        <td style=\"padding:8px 0;border-bottom:1px solid #eee;color:#333;font-size:14px;font-weight:bold;text-align:right;\">{{ $json.fields.Subscription }}</td>\n                      </tr>\n                      <tr>\n                        <td style=\"padding:8px 0;border-bottom:1px solid #eee;color:#777;font-size:14px;\">📋 Start Date</td>\n                        <td style=\"padding:8px 0;border-bottom:1px solid #eee;color:#333;font-size:14px;font-weight:bold;text-align:right;\">{{ $json.fields['Start Date'] }}</td>\n                      </tr>\n                      <tr>\n                        <td style=\"padding:8px 0;border-bottom:1px solid #eee;color:#777;font-size:14px;\">📋 End Date</td>\n                        <td style=\"padding:8px 0;border-bottom:1px solid #eee;color:#333;font-size:14px;font-weight:bold;text-align:right;\">{{ $json.fields['End Date'] }}</td>\n                      </tr>\n                      <tr>\n                        <td style=\"padding:8px 0;border-bottom:1px solid #eee;color:#777;font-size:14px;\">📧 Email</td>\n                        <td style=\"padding:8px 0;border-bottom:1px solid #eee;color:#333;font-size:14px;text-align:right;\">{{ $json.fields.Email }}</td>\n                      </tr>\n                      <tr>\n                        <td style=\"padding:8px 0;border-bottom:1px solid #eee;color:#777;font-size:14px;\">📱 Phone</td>\n                        <td style=\"padding:8px 0;border-bottom:1px solid #eee;color:#333;font-size:14px;text-align:right;\">{{ $json.fields.Phone }}</td>\n                      </tr>\n                      <tr>\n                        <td style=\"padding:8px 0;color:#777;font-size:14px;\">✅ Status</td>\n                        <td style=\"padding:8px 0;text-align:right;\"><span style=\"background:#e6f9f0;color:#1a7a4a;font-size:13px;font-weight:bold;padding:4px 12px;border-radius:20px;\">Active</span></td>\n                      </tr>\n                    </table>\n                  </td>\n                </tr>\n              </table>\n\n              <!-- Next Steps -->\n              <table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" style=\"background:#f0fff4;border-left:4px solid #028A0F;border-radius:0 8px 8px 0;margin-bottom:24px;\">\n                <tr>\n                  <td style=\"padding:16px 20px;\">\n                    <p style=\"margin:0 0 8px;font-size:14px;font-weight:bold;color:#028A0F;\">Next Steps</p>\n                    <p style=\"margin:0;font-size:14px;color:#555;line-height:1.7;\">👉 Visit our front desk to collect your <strong>access card</strong><br>👉 Download our gym schedule from the notice board<br>👉 Meet your personal trainer for an orientation session</p>\n                  </td>\n                </tr>\n              </table>\n\n              <p style=\"color:#555;font-size:15px;line-height:1.7;margin:0 0 8px;\">If you have any questions, feel free to reach out to us. We are always happy to help!</p>\n              <p style=\"color:#555;font-size:15px;margin:0;\">Stay strong and keep pushing! 💪</p>\n            </td>\n          </tr>\n\n          <!-- CTA -->\n          <tr>\n            <td style=\"padding:0 30px 30px;text-align:center;\">\n              <a href=\"#\" style=\"display:inline-block;background:linear-gradient(135deg,#028A0F,#014D06);color:#ffffff;text-decoration:none;font-size:15px;font-weight:bold;padding:14px 36px;border-radius:30px;letter-spacing:1px;\">Visit Us Today 🏋️</a>\n            </td>\n          </tr>\n\n          <!-- Footer -->\n          <tr>\n            <td style=\"background:#0a0a0a;padding:24px 30px;text-align:center;\">\n              <p style=\"color:#028A0F;font-size:16px;font-weight:bold;margin:0 0 6px;\">⚡ SUPA ENERGY GYM</p>\n              <p style=\"color:#777;font-size:12px;margin:0 0 4px;\">Your fitness journey starts here</p>\n              <p style=\"color:#555;font-size:11px;margin:0;\">© 2026 Supa Energy Gym. All rights reserved.</p>\n            </td>\n          </tr>\n\n        </table>\n      </td>\n    </tr>\n  </table>\n\n</body>\n</html>",
+        "options": {
+          "appendAttribution": false
+        }
+      },
+      "id": "51440ddb-8f91-4f48-8c96-b4ab1de5fc30",
+      "name": "Send a message2",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.1,
+      "position": [
+        -832,
+        -512
+      ],
+      "webhookId": "766226ce-2e26-4ff0-8d27-142413537628",
+      "credentials": {
+        "gmailOAuth2": {
+          "id": "2ScWBAgZGXxigMyp",
+          "name": "Gmail OAuth2 API"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "sendTo": "={{ $json.fields.Email }}",
+        "subject": "Welcome to the Gym! 🏋️",
+        "message": "=<!DOCTYPE html>\n<html>\n<body style=\"margin:0;padding:0;background-color:#f4f4f4;font-family:Arial,sans-serif;\">\n  <table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" style=\"background-color:#f4f4f4;padding:30px 0;\">\n    <tr>\n      <td align=\"center\">\n        <table width=\"600\" cellpadding=\"0\" cellspacing=\"0\" style=\"background-color:#ffffff;border-radius:12px;overflow:hidden;box-shadow:0 4px 20px rgba(0,0,0,0.1);\">\n          <!-- Header -->\n          <tr>\n            <td style=\"background:linear-gradient(135deg,#028A0F,#014D06);padding:40px 30px;text-align:center;\">\n              <h1 style=\"color:#ffffff;margin:0;font-size:28px;letter-spacing:2px;\">⚡ SUPA ENERGY GYM</h1>\n              <p style=\"color:rgba(255,255,255,0.85);margin:8px 0 0;font-size:14px;letter-spacing:1px;\">MEMBERSHIP CONFIRMATION</p>\n            </td>\n          </tr>\n\n          <!-- Welcome Banner -->\n          <tr>\n            <td style=\"background:#0a0a0a;padding:20px 30px;text-align:center;\">\n              <p style=\"color:#028A0F;margin:0;font-size:16px;font-weight:bold;letter-spacing:1px;\">💪 YOU'RE OFFICIALLY A MEMBER!</p>\n            </td>\n          </tr>\n\n          <!-- Body -->\n          <tr>\n            <td style=\"padding:40px 30px;\">\n              <p style=\"color:#333;font-size:16px;margin:0 0 16px;\">Dear <strong>{{ $json.fields['Full Name'] }}</strong>,</p>\n              <p style=\"color:#555;font-size:15px;line-height:1.7;margin:0 0 20px;\">Welcome to the <strong>Supa Energy Gym</strong> family! Your membership has been successfully activated and we are thrilled to have you on board.</p>\n\n              <!-- Membership Details Card -->\n              <table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" style=\"background:#f9f9f9;border-radius:10px;border:1px solid #eee;margin-bottom:24px;\">\n                <tr>\n                  <td style=\"padding:20px 24px;\">\n                    <p style=\"margin:0 0 14px;font-size:14px;font-weight:bold;color:#028A0F;letter-spacing:1px;text-transform:uppercase;\">Membership Details</p>\n                    <table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\">\n                      <tr>\n                        <td style=\"padding:8px 0;border-bottom:1px solid #eee;color:#777;font-size:14px;\">📋 Plan</td>\n                        <td style=\"padding:8px 0;border-bottom:1px solid #eee;color:#333;font-size:14px;font-weight:bold;text-align:right;\">{{ $json.fields.Subscription }}</td>\n                      </tr>\n                      <tr>\n                        <td style=\"padding:8px 0;border-bottom:1px solid #eee;color:#777;font-size:14px;\">📋 Start Date</td>\n                        <td style=\"padding:8px 0;border-bottom:1px solid #eee;color:#333;font-size:14px;font-weight:bold;text-align:right;\">{{ $json.fields['Start Date'] }}</td>\n                      </tr>\n                      <tr>\n                        <td style=\"padding:8px 0;border-bottom:1px solid #eee;color:#777;font-size:14px;\">📋 End Date</td>\n                        <td style=\"padding:8px 0;border-bottom:1px solid #eee;color:#333;font-size:14px;font-weight:bold;text-align:right;\">{{ $json.fields['End Date'] }}</td>\n                      </tr>\n                      <tr>\n                        <td style=\"padding:8px 0;border-bottom:1px solid #eee;color:#777;font-size:14px;\">📧 Email</td>\n                        <td style=\"padding:8px 0;border-bottom:1px solid #eee;color:#333;font-size:14px;text-align:right;\">{{ $json.fields.Email }}</td>\n                      </tr>\n                      <tr>\n                        <td style=\"padding:8px 0;border-bottom:1px solid #eee;color:#777;font-size:14px;\">📱 Phone</td>\n                        <td style=\"padding:8px 0;border-bottom:1px solid #eee;color:#333;font-size:14px;text-align:right;\">{{ $json.fields.Phone }}</td>\n                      </tr>\n                      <tr>\n                        <td style=\"padding:8px 0;color:#777;font-size:14px;\">✅ Status</td>\n                        <td style=\"padding:8px 0;text-align:right;\"><span style=\"background:#e6f9f0;color:#1a7a4a;font-size:13px;font-weight:bold;padding:4px 12px;border-radius:20px;\">Active</span></td>\n                      </tr>\n                    </table>\n                  </td>\n                </tr>\n              </table>\n\n              <!-- Next Steps -->\n              <table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" style=\"background:#f0fff4;border-left:4px solid #028A0F;border-radius:0 8px 8px 0;margin-bottom:24px;\">\n                <tr>\n                  <td style=\"padding:16px 20px;\">\n                    <p style=\"margin:0 0 8px;font-size:14px;font-weight:bold;color:#028A0F;\">Next Steps</p>\n                    <p style=\"margin:0;font-size:14px;color:#555;line-height:1.7;\">👉 Visit our front desk to collect your <strong>access card</strong><br>👉 Download our gym schedule from the notice board<br>👉 Meet your personal trainer for an orientation session</p>\n                  </td>\n                </tr>\n              </table>\n\n              <p style=\"color:#555;font-size:15px;line-height:1.7;margin:0 0 8px;\">If you have any questions, feel free to reach out to us. We are always happy to help!</p>\n              <p style=\"color:#555;font-size:15px;margin:0;\">Stay strong and keep pushing! 💪</p>\n            </td>\n          </tr>\n\n          <!-- CTA -->\n          <tr>\n            <td style=\"padding:0 30px 30px;text-align:center;\">\n              <a href=\"#\" style=\"display:inline-block;background:linear-gradient(135deg,#028A0F,#014D06);color:#ffffff;text-decoration:none;font-size:15px;font-weight:bold;padding:14px 36px;border-radius:30px;letter-spacing:1px;\">Visit Us Today 🏋️</a>\n            </td>\n          </tr>\n\n          <!-- Footer -->\n          <tr>\n            <td style=\"background:#0a0a0a;padding:24px 30px;text-align:center;\">\n              <p style=\"color:#028A0F;font-size:16px;font-weight:bold;margin:0 0 6px;\">⚡ SUPA ENERGY GYM</p>\n              <p style=\"color:#777;font-size:12px;margin:0 0 4px;\">Your fitness journey starts here</p>\n              <p style=\"color:#555;font-size:11px;margin:0;\">© 2026 Supa Energy Gym. All rights reserved.</p>\n            </td>\n          </tr>\n\n        </table>\n      </td>\n    </tr>\n  </table>\n\n</body>\n</html>",
+        "options": {
+          "appendAttribution": false
+        }
+      },
+      "id": "00108965-eda5-4a43-9a48-4f138f680025",
+      "name": "Send a message",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.1,
+      "position": [
+        -608,
+        -320
+      ],
+      "webhookId": "0d7e233e-fe15-4661-8ca9-23bbd5ebc85a",
+      "credentials": {
+        "gmailOAuth2": {
+          "id": "2ScWBAgZGXxigMyp",
+          "name": "Gmail OAuth2 API"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "rule": {
+          "interval": [
+            {
+              "field": "hours",
+              "hoursInterval": 24
+            },
+            {}
+          ]
+        }
+      },
+      "id": "277a8f20-09f6-4fc2-9cf0-021ceb77ee91",
+      "name": "Schedule Trigger",
+      "type": "n8n-nodes-base.scheduleTrigger",
+      "typeVersion": 1.2,
+      "position": [
+        -1712,
+        -96
+      ],
+      "notes": "Daily Subscription Check: Scheduled task to identify members with expiring subscriptions."
+    },
+    {
+      "parameters": {
+        "operation": "search",
+        "base": {
+          "__rl": true,
+          "value": "app4DLwFTu6iKiwUR",
+          "mode": "list",
+          "cachedResultName": "SUPA ENERGY MEMBERS",
+          "cachedResultUrl": "https://airtable.com/app4DLwFTu6iKiwUR"
+        },
+        "table": {
+          "__rl": true,
+          "value": "tblCCRVOxmPH0xwgS",
+          "mode": "list",
+          "cachedResultName": "Table 1",
+          "cachedResultUrl": "https://airtable.com/app4DLwFTu6iKiwUR/tblCCRVOxmPH0xwgS"
+        },
+        "filterByFormula": "=IS_SAME(DATEADD(TODAY(), 7, 'days'), {End Date}, 'day')",
+        "options": {
+          "fields": [
+            "Email",
+            "Phone",
+            "Full Name",
+            "Subscription",
+            "End Date"
+          ]
+        }
+      },
+      "id": "fc823d97-31ef-497f-80e1-00ef58154c6c",
+      "name": "Search records",
+      "type": "n8n-nodes-base.airtable",
+      "typeVersion": 2.1,
+      "position": [
+        -1488,
+        -96
+      ],
+      "credentials": {
+        "airtableTokenApi": {
+          "id": "jHMq2ni1iFpjcWMd",
+          "name": "Airtable Personal Access Token account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "sendTo": "={{ $('Search records').item.json.Email }}",
+        "subject": "⚠️ Your Gym Membership is Expiring Soon",
+        "message": "=<!DOCTYPE html>\n<html>\n<head>\n  <meta charset=\"UTF-8\" />\n  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\"/>\n</head>\n<body style=\"margin:0; padding:0; background-color:#f4f4f4; font-family: Arial, sans-serif;\">\n\n  <table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" style=\"background-color:#f4f4f4; padding: 30px 0;\">\n    <tr>\n      <td align=\"center\">\n        <table width=\"600\" cellpadding=\"0\" cellspacing=\"0\" style=\"background-color:#ffffff; border-radius:12px; overflow:hidden; box-shadow: 0 4px 20px rgba(0,0,0,0.1);\">\n\n          <!-- HEADER BANNER -->\n          <tr>\n            <td style=\"background: linear-gradient(135deg, #FF6B00, #FF0000); padding: 40px 30px; text-align:center;\">\n              <h1 style=\"margin:0; color:#ffffff; font-size:32px; letter-spacing:2px; text-transform:uppercase;\">⚡ SUPA ENERGY GYM</h1>\n              <p style=\"margin:8px 0 0; color:#ffe0c2; font-size:14px; letter-spacing:1px;\">POWER • STRENGTH • RESULTS</p>\n            </td>\n          </tr>\n\n          <!-- ALERT BADGE -->\n          <tr>\n            <td align=\"center\" style=\"padding: 30px 30px 0;\">\n              <div style=\"display:inline-block; background-color:#FFF3E0; border: 2px solid #FF6B00; border-radius:50px; padding:10px 25px;\">\n                <span style=\"color:#FF6B00; font-weight:bold; font-size:14px;\">⏳ MEMBERSHIP EXPIRY REMINDER</span>\n              </div>\n            </td>\n          </tr>\n\n          <!-- BODY -->\n          <tr>\n            <td style=\"padding: 30px 40px;\">\n              <h2 style=\"color:#1a1a1a; font-size:22px; margin:0 0 15px;\">\n                Hey, <span style=\"color:#FF6B00;\">{{ $('Search records').item.json['Full Name'] }}</span> 💪\n              </h2>\n\n              <p style=\"color:#444444; font-size:15px; line-height:1.7; margin:0 0 20px;\">\n                We hope you've been crushing your fitness goals! This is a friendly reminder that your \n                <strong style=\"color:#FF0000;\">Supa Energy Gym membership</strong> is expiring soon.\n              </p>\n\n              <!-- EXPIRY DATE BOX -->\n              <table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" style=\"margin-bottom:25px;\">\n                <tr>\n                  <td style=\"background: linear-gradient(135deg, #FF6B00, #FF0000); border-radius:10px; padding:20px; text-align:center;\">\n                    <p style=\"margin:0; color:#ffe0c2; font-size:13px; text-transform:uppercase; letter-spacing:1px;\">Your Membership Expires On</p>\n                    <p style=\"margin:8px 0 0; color:#ffffff; font-size:26px; font-weight:bold;\">\n                      📅 {{ $('Search records').item.json['End Date'] }}\n                    </p>\n                  </td>\n                </tr>\n              </table>\n\n              <p style=\"color:#444444; font-size:15px; line-height:1.7; margin:0 0 25px;\">\n                Don't let your momentum stop! Renew your membership today to continue enjoying \n                <strong>uninterrupted access</strong> to our world-class facilities, equipment, and coaches.\n              </p>\n\n              <!-- CTA BUTTON -->\n              <table width=\"100%\" cellpadding=\"0\" cellspacing=\"0\" style=\"margin-bottom:25px;\">\n                <tr>\n                  <td align=\"center\">\n                    <a href=\"https://forms.fillout.com/t/f1D1No8TSVus\" target=\"_blank\" style=\"display:inline-block; background: linear-gradient(135deg, #FF6B00, #FF0000); color:#ffffff; text-decoration:none; font-size:16px; font-weight:bold; padding:15px 40px; border-radius:50px; letter-spacing:1px;\">\n                      🔥 RENEW MY MEMBERSHIP\n                    </a>\n                  </td>\n                </tr>\n              </table>\n\n              <p style=\"color:#777777; font-size:14px; line-height:1.7; margin:0; text-align:center;\">\n                You can also visit us at the <strong>front desk</strong> to renew in person.\n              </p>\n            </td>\n          </tr>\n\n          <!-- MOTIVATIONAL STRIP -->\n          <tr>\n            <td style=\"background-color:#1a1a1a; padding:20px 40px; text-align:center;\">\n              <p style=\"margin:0; color:#FF6B00; font-size:16px; font-weight:bold; letter-spacing:1px;\">\n                \"The only bad workout is the one that didn't happen.\"\n              </p>\n            </td>\n          </tr>\n\n          <!-- FOOTER -->\n          <tr>\n            <td style=\"padding:25px 40px; text-align:center; background-color:#f9f9f9;\">\n              <p style=\"margin:0 0 5px; color:#1a1a1a; font-weight:bold; font-size:15px;\">⚡ The Supa Energy Gym Team</p>\n              <p style=\"margin:0; color:#999999; font-size:12px;\">Keep pushing. Keep growing. Stay Supa! 💥</p>\n            </td>\n          </tr>\n\n        </table>\n      </td>\n    </tr>\n  </table>\n\n</body>\n</html>",
+        "options": {
+          "appendAttribution": false
+        }
+      },
+      "id": "47f69055-9a5c-40bc-8a29-62956d9087e7",
+      "name": "Send a message1",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.1,
+      "position": [
+        -1056,
+        -112
+      ],
+      "webhookId": "03057f06-2013-4411-a5a3-50fa64884233",
+      "credentials": {
+        "gmailOAuth2": {
+          "id": "2ScWBAgZGXxigMyp",
+          "name": "Gmail OAuth2 API"
+        }
+      },
+      "notes": "Renewal/Expiring: Sends a personalized renewal email and alerts the admin of the expiring status."
+    },
+    {
+      "parameters": {
+        "rules": {
+          "values": [
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 3
+                },
+                "conditions": [
+                  {
+                    "leftValue": "={{ $json.questions.qZ1w.value[0] }}",
+                    "rightValue": "",
+                    "operator": {
+                      "type": "object",
+                      "operation": "notExists",
+                      "singleValue": true
+                    },
+                    "id": "7641f455-dfeb-4148-8a8c-1413711a945e"
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "No Passport"
+            },
+            {
+              "conditions": {
+                "options": {
+                  "caseSensitive": true,
+                  "leftValue": "",
+                  "typeValidation": "strict",
+                  "version": 3
+                },
+                "conditions": [
+                  {
+                    "id": "88ef19e1-5080-4562-a68f-79cf415bb278",
+                    "leftValue": "={{ $json.questions.qZ1w.value[0] }}",
+                    "rightValue": "",
+                    "operator": {
+                      "type": "object",
+                      "operation": "exists",
+                      "singleValue": true
+                    }
+                  }
+                ],
+                "combinator": "and"
+              },
+              "renameOutput": true,
+              "outputKey": "Passport"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.switch",
+      "typeVersion": 3.4,
+      "position": [
+        -1728,
+        -416
+      ],
+      "id": "3db9dbb1-efbc-4c43-b7bf-509cdc861836",
+      "name": "Switch"
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        -1056,
+        -512
+      ],
+      "id": "63147ba4-32ad-4336-9581-86ecc0fb013e",
+      "name": "Wait",
+      "webhookId": "80c7dd5a-c25a-4e4d-9afc-072cbd5768ff"
+    },
+    {
+      "parameters": {},
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.1,
+      "position": [
+        -832,
+        -320
+      ],
+      "id": "b4e78be6-00b9-47d8-9687-85c366880580",
+      "name": "Wait1",
+      "webhookId": "16078bcb-5f74-4aa4-b855-bee5be093c13"
+    },
+    {
+      "parameters": {
+        "jsCode": "// ── Gym Subscription End Date Calculator ──\n// Paste this into an n8n \"Code\" node (Run Once for Each Item)\n\nconst questions = $input.item.json.questions;\n\n// Extract values\nconst startDateValue   = questions?.q1WA?.value;\nconst subscriptionPlan = questions?.dRSA?.value;\nconst fullName         = questions?.tMeC?.value  || \"N/A\";\nconst email            = questions?.[\"3DYf\"]?.value || \"N/A\";\nconst phoneNumber      = questions?.ttHw?.value  || \"N/A\";\n\n// Map plan to months\nconst planMonthMap = {\n  \"1month\":   1,\n  \"3month\":   3,\n  \"6month\":   6,\n  \"12month\":  12,\n  \"1 month\":  1,\n  \"3 months\": 3,\n  \"6 months\": 6,\n  \"12 months\":12,\n};\n\nconst months = planMonthMap[subscriptionPlan?.trim().toLowerCase()];\n\n// Calculate end date\nconst startDate = new Date(startDateValue);\nconst endDate   = new Date(startDate);\nendDate.setMonth(endDate.getMonth() + months);\nconst endDateFormatted = endDate.toISOString().split(\"T\")[0];\n\nreturn {\n  fullName,\n  email,\n  phoneNumber,\n  subscriptionPlan,\n  startDate:  startDateValue,\n  endDate:    endDateFormatted,\n  durationMonths: months,\n};"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -1280,
+        -320
+      ],
+      "id": "2e8da100-d832-45ed-81a6-3e9f233a5a1b",
+      "name": "Calculates End date"
+    },
+    {
+      "parameters": {
+        "jsCode": "const items = $input.all();\n\nfor (const item of items) {\n  item.json.profilePicArray = [\n    { \n      url: item.json.secure_url,\n      filename: item.json.original_filename + \".jpg\"\n    }\n  ];\n}\n\nreturn items;"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -1504,
+        -320
+      ],
+      "id": "7130cff3-41d4-4a41-8786-cffd51ecc721",
+      "name": "Output Image as Array"
+    },
+    {
+      "parameters": {
+        "operation": "create",
+        "base": {
+          "__rl": true,
+          "value": "app4DLwFTu6iKiwUR",
+          "mode": "list",
+          "cachedResultName": "SUPA ENERGY MEMBERS",
+          "cachedResultUrl": "https://airtable.com/app4DLwFTu6iKiwUR"
+        },
+        "table": {
+          "__rl": true,
+          "value": "tblGCioQ83eZkbvGr",
+          "mode": "list",
+          "cachedResultName": "table 2",
+          "cachedResultUrl": "https://airtable.com/app4DLwFTu6iKiwUR/tblGCioQ83eZkbvGr"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "Full Name": "={{ $json.fullName }}",
+            "Email": "={{ $json.email }}",
+            "Phone": "={{ $json.phoneNumber }}",
+            "Subscription": "={{ $json.subscriptionPlan }}",
+            "Start Date": "={{ $json.startDate }}",
+            "End Date": "={{ $json.endDate }}"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "Full Name",
+              "displayName": "Full Name",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Email",
+              "displayName": "Email",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Phone",
+              "displayName": "Phone",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Subscription",
+              "displayName": "Subscription",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Start Date",
+              "displayName": "Start Date",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "End Date",
+              "displayName": "End Date",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {
+          "typecast": true
+        }
+      },
+      "id": "945b4595-7f8f-4801-9708-a4ad85abd180",
+      "name": "No passport upload members",
+      "type": "n8n-nodes-base.airtable",
+      "typeVersion": 2.1,
+      "position": [
+        -1280,
+        -512
+      ],
+      "credentials": {
+        "airtableTokenApi": {
+          "id": "jHMq2ni1iFpjcWMd",
+          "name": "Airtable Personal Access Token account"
+        }
+      },
+      "notes": "Member w/o Photo: Creates a basic member record in Airtable."
+    },
+    {
+      "parameters": {
+        "operation": "create",
+        "base": {
+          "__rl": true,
+          "value": "app4DLwFTu6iKiwUR",
+          "mode": "list",
+          "cachedResultName": "SUPA TECH",
+          "cachedResultUrl": "https://airtable.com/app4DLwFTu6iKiwUR"
+        },
+        "table": {
+          "__rl": true,
+          "value": "tblCCRVOxmPH0xwgS",
+          "mode": "list",
+          "cachedResultName": "Table 1",
+          "cachedResultUrl": "https://airtable.com/app4DLwFTu6iKiwUR/tblCCRVOxmPH0xwgS"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "Email": "={{ $json.email }}",
+            "Profile Picture": "={{ $('Output Image as Array').item.json.questions.qZ1w.value }}",
+            "Full Name": "={{ $json.fullName }}",
+            "Subscription": "={{ $json.subscriptionPlan }}",
+            "Phone": "={{ $json.phoneNumber }}",
+            "End Date": "={{ $json.endDate }}",
+            "Start Date": "={{ $('Output Image as Array').item.json.questions.q1WA.value }}"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "Full Name",
+              "displayName": "Full Name",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Profile Picture",
+              "displayName": "Profile Picture",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "array",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Email",
+              "displayName": "Email",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Phone",
+              "displayName": "Phone",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Subscription",
+              "displayName": "Subscription",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Start Date",
+              "displayName": "Start Date",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "dateTime",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "End Date",
+              "displayName": "End Date",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "dateTime",
+              "readOnly": false,
+              "removed": false
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {
+          "typecast": true
+        }
+      },
+      "id": "6a1a43d1-17fe-4766-8363-64fe1254bea3",
+      "name": "passport upload members",
+      "type": "n8n-nodes-base.airtable",
+      "typeVersion": 2.1,
+      "position": [
+        -1056,
+        -320
+      ],
+      "credentials": {
+        "airtableTokenApi": {
+          "id": "jHMq2ni1iFpjcWMd",
+          "name": "Airtable Personal Access Token account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "operation": "search",
+        "base": {
+          "__rl": true,
+          "value": "app4DLwFTu6iKiwUR",
+          "mode": "list",
+          "cachedResultName": "SUPA ENERGY MEMBERS",
+          "cachedResultUrl": "https://airtable.com/app4DLwFTu6iKiwUR"
+        },
+        "table": {
+          "__rl": true,
+          "value": "tblCCRVOxmPH0xwgS",
+          "mode": "list",
+          "cachedResultName": "Table 1",
+          "cachedResultUrl": "https://airtable.com/app4DLwFTu6iKiwUR/tblCCRVOxmPH0xwgS"
+        },
+        "filterByFormula": "=={Email}='{{ $('Renewal Form').item.json.questions.iNB3.value }}'",
+        "options": {}
+      },
+      "id": "969c524d-dbf1-42bc-a821-95964973e55b",
+      "name": "Search records1",
+      "type": "n8n-nodes-base.airtable",
+      "typeVersion": 2.1,
+      "position": [
+        -1568,
+        96
+      ],
+      "alwaysOutputData": false,
+      "credentials": {
+        "airtableTokenApi": {
+          "id": "jHMq2ni1iFpjcWMd",
+          "name": "Airtable Personal Access Token account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "content": "RENEWAL WORKFLOW"
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        -1968,
+        80
+      ],
+      "typeVersion": 1,
+      "id": "f319e16d-fcf6-41b2-9b78-5b914003be9a",
+      "name": "Sticky Note"
+    },
+    {
+      "parameters": {
+        "content": "GYM RENEWAL REMINDER"
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        -1952,
+        -160
+      ],
+      "typeVersion": 1,
+      "id": "6c9faa96-d2b6-4d31-a692-bf7f12dabb5d",
+      "name": "Sticky Note1"
+    },
+    {
+      "parameters": {
+        "content": "REGISTRATION WORKFLOW"
+      },
+      "type": "n8n-nodes-base.stickyNote",
+      "position": [
+        -1952,
+        -544
+      ],
+      "typeVersion": 1,
+      "id": "4319baba-0683-48b7-bbb9-5d3ac8e8bd14",
+      "name": "Sticky Note2"
+    },
+    {
+      "parameters": {
+        "jsCode": "// ── Gym Subscription End Date Calculator ──\n// Paste this into an n8n \"Code\" node (Run Once for Each Item)\n\nconst questions = $input.item.json.questions;\n\n// Extract values\nconst startDateValue   = questions?.q1WA?.value;\nconst subscriptionPlan = questions?.dRSA?.value;\nconst fullName         = questions?.tMeC?.value  || \"N/A\";\nconst email            = questions?.[\"3DYf\"]?.value || \"N/A\";\nconst phoneNumber      = questions?.ttHw?.value  || \"N/A\";\n\n// Map plan to months\nconst planMonthMap = {\n  \"1month\":   1,\n  \"3month\":   3,\n  \"6month\":   6,\n  \"12month\":  12,\n  \"1 month\":  1,\n  \"3 months\": 3,\n  \"6 months\": 6,\n  \"12 months\":12,\n};\n\nconst months = planMonthMap[subscriptionPlan?.trim().toLowerCase()];\n\n// Calculate end date\nconst startDate = new Date(startDateValue);\nconst endDate   = new Date(startDate);\nendDate.setMonth(endDate.getMonth() + months);\nconst endDateFormatted = endDate.toISOString().split(\"T\")[0];\n\nreturn {\n  fullName,\n  email,\n  phoneNumber,\n  subscriptionPlan,\n  startDate:  startDateValue,\n  endDate:    endDateFormatted,\n  durationMonths: months,\n};"
+      },
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -1504,
+        -512
+      ],
+      "id": "c7308b51-410b-4fb7-8d6c-d1d2b314f813",
+      "name": "Calculate End Date"
+    },
+    {
+      "parameters": {
+        "jsCode": "// Pull data from Fillout using question IDs\nconst questions = $('Renewal Form').item.json.questions;\n\nconst email = questions.iNB3?.value || '';\nconst fullName = questions.c9BA?.value || 'Not provided';\nconst plan = questions.nH6M?.value || '';\n\n// Get Airtable record ID from search result\nconst recordId = $('Search records1').item.json.id;\n\n// Calculate new start and end dates\nconst startDate = new Date();\n\nconst planMonths = {\n  '1mnth': 1,\n  'monthly': 1,\n  '3mnth': 3,\n  'quarterly': 3,\n  '6mnth': 6,\n  'annual': 12,\n  '12mnth': 12\n};\n\nconst months = planMonths[plan.toLowerCase()] || 1;\nconst endDate = new Date(startDate);\nendDate.setMonth(endDate.getMonth() + months);\n\n// Format dates as YYYY-MM-DD\nconst formatDate = (date) => date.toISOString().split('T')[0];\n\nreturn [{\n  json: {\n    recordId: recordId,\n    email: email,\n    full_name: fullName,\n    plan: plan,\n    status: 'Active',\n    start_date: formatDate(startDate),\n    end_date: formatDate(endDate),\n    last_renewed: formatDate(startDate),\n    renewal_notified: false\n  }\n}];"
+      },
+      "id": "a6b77923-0ee7-4ba3-ab8d-9c19a0eac237",
+      "name": "Sets New Subscription Date",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        -1344,
+        96
+      ]
+    },
+    {
+      "parameters": {
+        "sendTo": "={{ $('Sets New Subscription Date').item.json.email }}",
+        "subject": "Your Gym Membership Has Been Renewed!",
+        "message": "=  <tr>\n            <td style=\"background: linear-gradient(135deg, #FF6B00, #FF0000); padding: 40px 30px; text-align:center;\">\n              <h1 style=\"margin:0; color:#ffffff; font-size:32px; letter-spacing:2px; text-transform:uppercase;\">⚡ SUPA ENERGY GYM</h1>\n              <p style=\"margin:8px 0 0; color:#ffe0c2; font-size:14px; letter-spacing:1px;\">POWER • STRENGTH • RESULTS</p>\n            </td>\n          </tr>\n\n<div style=\"font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; padding: 20px;\">\n  <h2 style=\"color: \n#2d6a4f;\">Membership Renewed Successfully!</h2>\n  <p>Hello {{ $('Sets New Subscription Date').item.json.full_name }},</p>\n  <p>Your gym membership has been renewed and your record has been updated. Here are your new membership details:</p>\n  <table style=\"width:100%; border-collapse: collapse; margin: 20px 0;\">\n    <tr style=\"background:\n#f4f4f4\">\n      <td style=\"padding:10px; border:1px solid #ddd;\"><strong>Full Name</strong></td>\n      <td style=\"padding:10px; border:1px solid #ddd;\">{{ $('Sets New Subscription Date').item.json.full_name }}</td>\n    </tr>\n    <tr>\n      <td style=\"padding:10px; border:1px solid #ddd;\"><strong>Plan</strong></td>\n      <td style=\"padding:10px; border:1px solid #ddd;\">{{ $('Sets New Subscription Date').item.json.plan }}</td>\n    </tr>\n    <tr style=\"background:\n#f4f4f4\">\n      <td style=\"padding:10px; border:1px solid #ddd;\"><strong>Status</strong></td>\n      <td style=\"padding:10px; border:1px solid #ddd;\">Active</td>\n    </tr>\n    <tr>\n      <td style=\"padding:10px; border:1px solid #ddd;\"><strong>Start Date</strong></td>\n      <td style=\"padding:10px; border:1px solid #ddd;\">{{ $('Sets New Subscription Date').item.json.start_date }}</td>\n    </tr>\n    <tr style=\"background:\n#f4f4f4\">\n      <td style=\"padding:10px; border:1px solid #ddd;\"><strong>New Expiry Date</strong></td>\n      <td style=\"padding:10px; border:1px solid #ddd;\">{{ $('Sets New Subscription Date').item.json.end_date }}</td>\n    </tr>\n    <tr>\n      <td style=\"padding:10px; border:1px solid #ddd;\"><strong>Last Renewed</strong></td>\n      <td style=\"padding:10px; border:1px solid #ddd;\">{{ $('Sets New Subscription Date').item.json.last_renewed }}</td>\n    </tr>\n  </table>\n  <p>Thank you for renewing your membership. We look forward to seeing you at the gym!</p>\n  <p style=\"color: #888; font-size: 12px;\">If you have any questions, please contact us at the front desk.</p>\n</div>",
+        "options": {}
+      },
+      "id": "aa16bc1b-7977-489d-a23f-bb55f375b23f",
+      "name": "Renewal Successful ",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2,
+      "position": [
+        -960,
+        96
+      ],
+      "webhookId": "7e7f5721-8fc2-43c8-bc74-26ee65ca1846",
+      "credentials": {
+        "gmailOAuth2": {
+          "id": "2ScWBAgZGXxigMyp",
+          "name": "Gmail OAuth2 API"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "form": "f1D1No8TSVus"
+      },
+      "type": "n8n-nodes-fillout.filloutTrigger",
+      "typeVersion": 1,
+      "position": [
+        -1744,
+        96
+      ],
+      "id": "37020e7b-6396-43e4-ba5b-242f6f34c27b",
+      "name": "Renewal Form",
+      "webhookId": "daef7c34-fac1-405f-b8c0-e440ead34859",
+      "credentials": {
+        "filloutApi": {
+          "id": "FsGNUXgzlO03iW0V",
+          "name": "Fillout account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "form": "he6pszAZgbus"
+      },
+      "type": "n8n-nodes-fillout.filloutTrigger",
+      "typeVersion": 1,
+      "position": [
+        -1904,
+        -416
+      ],
+      "id": "ccb228b8-f330-4676-88cd-69b873313072",
+      "name": "Registration Form",
+      "webhookId": "daef7c34-fac1-405f-b8c0-e440ead34859",
+      "credentials": {
+        "filloutApi": {
+          "id": "FsGNUXgzlO03iW0V",
+          "name": "Fillout account"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "strict",
+            "version": 3
+          },
+          "conditions": [
+            {
+              "id": "ada524d6-61a0-4583-abfa-729fe6696aa7",
+              "leftValue": "={{ $json[\"End Date\"] }}",
+              "rightValue": "={{ DateTime.now().plus({ days: 7 }).toISODate() }}",
+              "operator": {
+                "type": "string",
+                "operation": "equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.3,
+      "position": [
+        -1280,
+        -96
+      ],
+      "id": "14c3309a-7f6a-4d77-add2-ccfe9991e388",
+      "name": "Membership Expiry date found"
+    },
+    {
+      "parameters": {
+        "operation": "update",
+        "base": {
+          "__rl": true,
+          "value": "app4DLwFTu6iKiwUR",
+          "mode": "list",
+          "cachedResultName": "SUPA ENERGY MEMBERS",
+          "cachedResultUrl": "https://airtable.com/app4DLwFTu6iKiwUR"
+        },
+        "table": {
+          "__rl": true,
+          "value": "tblCCRVOxmPH0xwgS",
+          "mode": "list",
+          "cachedResultName": "Table 1",
+          "cachedResultUrl": "https://airtable.com/app4DLwFTu6iKiwUR/tblCCRVOxmPH0xwgS"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "Status": true,
+            "Status copy": false,
+            "id": "={{ $('Search records1').item.json.id }}",
+            "Subscription": "={{ $('Sets New Subscription Date').item.json.plan }}",
+            "Start Date": "={{ $('Sets New Subscription Date').item.json.start_date }}",
+            "End Date": "={{ $('Sets New Subscription Date').item.json.end_date }}"
+          },
+          "matchingColumns": [
+            "id"
+          ],
+          "schema": [
+            {
+              "id": "id",
+              "displayName": "id",
+              "required": false,
+              "defaultMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": true,
+              "removed": false
+            },
+            {
+              "id": "Full Name",
+              "displayName": "Full Name",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": true
+            },
+            {
+              "id": "Profile Picture",
+              "displayName": "Profile Picture",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "array",
+              "readOnly": false,
+              "removed": true
+            },
+            {
+              "id": "Email",
+              "displayName": "Email",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": true
+            },
+            {
+              "id": "Phone",
+              "displayName": "Phone",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": true
+            },
+            {
+              "id": "Subscription",
+              "displayName": "Subscription",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "string",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Start Date",
+              "displayName": "Start Date",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "dateTime",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "End Date",
+              "displayName": "End Date",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "dateTime",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Status",
+              "displayName": "Status",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "boolean",
+              "readOnly": false,
+              "removed": false
+            },
+            {
+              "id": "Status copy",
+              "displayName": "Status copy",
+              "required": false,
+              "defaultMatch": false,
+              "canBeUsedToMatch": true,
+              "display": true,
+              "type": "boolean",
+              "readOnly": false,
+              "removed": false
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {
+          "typecast": true
+        }
+      },
+      "id": "a43643b1-cc4c-436f-bae6-c7db5d6ad741",
+      "name": "Update Membership record",
+      "type": "n8n-nodes-base.airtable",
+      "typeVersion": 2.1,
+      "position": [
+        -1152,
+        96
+      ],
+      "credentials": {
+        "airtableTokenApi": {
+          "id": "jHMq2ni1iFpjcWMd",
+          "name": "Airtable Personal Access Token account"
+        }
+      }
+    }
+  ],
+  "pinData": {},
+  "connections": {
+    "Send a message2": {
+      "main": [
+        []
+      ]
+    },
+    "Send a message": {
+      "main": [
+        []
+      ]
+    },
+    "Schedule Trigger": {
+      "main": [
+        [
+          {
+            "node": "Search records",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Search records": {
+      "main": [
+        [
+          {
+            "node": "Membership Expiry date found",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Send a message1": {
+      "main": [
+        []
+      ]
+    },
+    "Switch": {
+      "main": [
+        [
+          {
+            "node": "Calculate End Date",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Output Image as Array",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Wait": {
+      "main": [
+        [
+          {
+            "node": "Send a message2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Wait1": {
+      "main": [
+        [
+          {
+            "node": "Send a message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Calculates End date": {
+      "main": [
+        [
+          {
+            "node": "passport upload members",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Output Image as Array": {
+      "main": [
+        [
+          {
+            "node": "Calculates End date",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "No passport upload members": {
+      "main": [
+        [
+          {
+            "node": "Wait",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "passport upload members": {
+      "main": [
+        [
+          {
+            "node": "Wait1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Search records1": {
+      "main": [
+        [
+          {
+            "node": "Sets New Subscription Date",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Calculate End Date": {
+      "main": [
+        [
+          {
+            "node": "No passport upload members",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Sets New Subscription Date": {
+      "main": [
+        [
+          {
+            "node": "Update Membership record",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Renewal Form": {
+      "main": [
+        [
+          {
+            "node": "Search records1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Registration Form": {
+      "main": [
+        [
+          {
+            "node": "Switch",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Membership Expiry date found": {
+      "main": [
+        [
+          {
+            "node": "Send a message1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Update Membership record": {
+      "main": [
+        [
+          {
+            "node": "Renewal Successful ",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate"
+  },
+  "versionId": "3b75e58c-041a-4706-a2b5-e43d02a68203",
+  "meta": {
+    "templateCredsSetupCompleted": true,
+    "instanceId": "cf0af2987bfa07e42f194aeb2c0164c013b9448597180838dfe3459244900cb6"
+  },
+  "id": "QhXOiJPWjEFR1ktp",
+  "tags": [
+    {
+      "updatedAt": "2026-05-09T19:30:48.975Z",
+      "createdAt": "2026-05-09T19:30:48.975Z",
+      "id": "JQrnPOdndhChsaDM",
+      "name": "gym-membership"
+    }
+  ]
+}
