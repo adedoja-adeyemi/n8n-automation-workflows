@@ -1,0 +1,790 @@
+{
+  "name": "Education Workflow",
+  "nodes": [
+    {
+      "parameters": {
+        "assignments": {
+          "assignments": [
+            {
+              "id": "2a498b15-bcb3-42b7-a0ee-bfbf24a91e81",
+              "name": "First Name",
+              "value": "={{ $json['First Name'] }}",
+              "type": "string"
+            },
+            {
+              "id": "57d60538-77d5-474b-9352-e091da0c01e3",
+              "name": "Other Name",
+              "value": "={{ $json['Other Name'] }}",
+              "type": "string"
+            },
+            {
+              "id": "7a61737b-55d1-4e9d-9c15-5884171faff9",
+              "name": "Last Name",
+              "value": "={{ $json['Last Name'] }}",
+              "type": "string"
+            },
+            {
+              "id": "d16ccc7a-d58e-45f9-846d-69f772f7cd37",
+              "name": "Gender",
+              "value": "={{ $json.Gender }}",
+              "type": "string"
+            },
+            {
+              "id": "1cc530aa-7bc7-46d8-953b-52d6d9961c04",
+              "name": "Suffix",
+              "value": "={{ $json.Suffix }}",
+              "type": "array"
+            },
+            {
+              "id": "2da06f7c-1e99-4088-8f48-ec02b050f57d",
+              "name": "Nationality",
+              "value": "={{ $json.Nationality }}",
+              "type": "string"
+            },
+            {
+              "id": "ac694ddd-1be4-4a09-93a2-0b210091db4c",
+              "name": "Email address",
+              "value": "={{ $json['Email address'] }}",
+              "type": "string"
+            },
+            {
+              "id": "03abde43-dffc-497a-807f-73e5f87a9e97",
+              "name": "Mobile Number",
+              "value": "={{ $json['Mobile Number'] }}",
+              "type": "number"
+            },
+            {
+              "id": "28a5b104-c657-4024-bb69-09461e4a8018",
+              "name": "Residential Address",
+              "value": "={{ $json['Residential Address'] }}",
+              "type": "string"
+            },
+            {
+              "id": "a82f2242-1cc0-43ef-8886-c764f9ab0407",
+              "name": "Country of Residence",
+              "value": "={{ $json['Country of Residence'] }}",
+              "type": "string"
+            },
+            {
+              "id": "6f545569-d1d1-4cb9-948e-c5dea43b44e5",
+              "name": "Applicant/Student",
+              "value": "={{ $json['Applicant/Student'] }}",
+              "type": "string"
+            },
+            {
+              "id": "2761cb0d-19cb-4cdc-82c4-8cff480d5e56",
+              "name": "Status",
+              "value": "={{ $json.Status }}",
+              "type": "array"
+            },
+            {
+              "id": "70ecc31f-99b7-43c5-b3dc-8d61981b5faf",
+              "name": "Library Experience/Intern",
+              "value": "={{ $json['Library Experience/Intern'] }}",
+              "type": "string"
+            },
+            {
+              "id": "6c34aa08-6f9f-4905-b7b3-38ed861a4a72",
+              "name": "CGPA",
+              "value": "={{ $json.CGPA }}",
+              "type": "string"
+            },
+            {
+              "id": "53076cfe-1239-4219-8ce5-27f54c2c499b",
+              "name": "submittedAt",
+              "value": "={{ $json.submittedAt }}",
+              "type": "string"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [
+        -64,
+        -32
+      ],
+      "id": "54f59b3a-8a05-45b6-9db3-fcf1b8f57e9d",
+      "name": "Edit Fields"
+    },
+    {
+      "parameters": {
+        "formTitle": "UNIVERSITY OF ALBERTA, EDMONTON CANADA  (FACULTY OF EDUCATION)",
+        "formDescription": "Masters in Library and Information Science Scholarship Application Form.\n\nThis Application form is strictly for applicants who wants to further their education in Library and Information science. Carefully fill in the necessary details as any mistake will not allow for application vetting.",
+        "formFields": {
+          "values": [
+            {
+              "fieldLabel": "First Name",
+              "placeholder": "enter your firstname",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Other Name",
+              "placeholder": "enter other name",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Last Name",
+              "placeholder": "enter your surname",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Gender",
+              "fieldType": "dropdown",
+              "fieldOptions": {
+                "values": [
+                  {
+                    "option": "Female"
+                  },
+                  {
+                    "option": "Male"
+                  }
+                ]
+              },
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Suffix",
+              "fieldType": "checkbox",
+              "fieldOptions": {
+                "values": [
+                  {
+                    "option": "I"
+                  },
+                  {
+                    "option": "Snr"
+                  },
+                  {
+                    "option": "Jnr"
+                  },
+                  {
+                    "option": "Ms"
+                  },
+                  {
+                    "option": "Mrs"
+                  },
+                  {
+                    "option": "Mr"
+                  }
+                ]
+              }
+            },
+            {
+              "fieldLabel": "Nationality",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Email address",
+              "fieldType": "email",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Mobile Number",
+              "fieldType": "number",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Residential Address",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Country of Residence",
+              "fieldType": "dropdown",
+              "fieldOptions": {
+                "values": [
+                  {
+                    "option": "Nigeria"
+                  },
+                  {
+                    "option": "Ghana"
+                  },
+                  {
+                    "option": "Canada"
+                  },
+                  {
+                    "option": "Australia"
+                  },
+                  {
+                    "option": "Europe"
+                  },
+                  {
+                    "option": "North Asia"
+                  },
+                  {
+                    "option": "South America"
+                  },
+                  {
+                    "option": "India"
+                  },
+                  {
+                    "option": "America"
+                  },
+                  {
+                    "option": "Tunisia"
+                  },
+                  {
+                    "option": "Others"
+                  }
+                ]
+              },
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Applicant/Student",
+              "fieldType": "dropdown",
+              "fieldOptions": {
+                "values": [
+                  {
+                    "option": "Current"
+                  },
+                  {
+                    "option": "Fresh"
+                  }
+                ]
+              },
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Status",
+              "fieldType": "checkbox",
+              "fieldOptions": {
+                "values": [
+                  {
+                    "option": "Int'l"
+                  },
+                  {
+                    "option": "Citizen"
+                  }
+                ]
+              },
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "Library Experience/Intern",
+              "fieldType": "dropdown",
+              "fieldOptions": {
+                "values": [
+                  {
+                    "option": "3-6mnth"
+                  },
+                  {
+                    "option": "6-1yr"
+                  },
+                  {
+                    "option": "2-10yrs"
+                  }
+                ]
+              },
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "CGPA",
+              "fieldType": "dropdown",
+              "fieldOptions": {
+                "values": [
+                  {
+                    "option": "3.0-3.5"
+                  },
+                  {
+                    "option": "3.5-4.0"
+                  },
+                  {
+                    "option": "4.0-5.0"
+                  }
+                ]
+              },
+              "requiredField": true
+            }
+          ]
+        },
+        "options": {
+          "appendAttribution": false,
+          "buttonLabel": "APPLY",
+          "customCss": ":root {\n\t--font-family: 'Open Sans', sans-serif;\n\t--font-weight-normal: 400;\n\t--font-weight-bold: 600;\n\t--font-size-body: 12px;\n\t--font-size-label: 14px;\n\t--font-size-test-notice: 12px;\n\t--font-size-input: 14px;\n\t--font-size-header: 20px;\n\t--font-size-paragraph: 14px;\n\t--font-size-link: 12px;\n\t--font-size-error: 12px;\n\t--font-size-html-h1: 28px;\n\t--font-size-html-h2: 20px;\n\t--font-size-html-h3: 16px;\n\t--font-size-html-h4: 14px;\n\t--font-size-html-h5: 12px;\n\t--font-size-html-h6: 10px;\n\t--font-size-subheader: 14px;\n\n\t/* Colors */\n\t--color-background: #fbfcfe;\n\t--color-test-notice-text: #e6a23d;\n\t--color-test-notice-bg: #fefaf6;\n\t--color-test-notice-border: #f6dcb7;\n\t--color-card-bg: #ffffff;\n\t--color-card-border: #dbdfe7;\n\t--color-card-shadow: rgba(99, 77, 255, 0.06);\n\t--color-link: #7e8186;\n\t--color-header: #50C878;\n\t--color-label: #555555;\n\t--color-input-border: #dbdfe7;\n\t--color-input-text: #71747A;\n\t--color-focus-border: rgb(90, 76, 194);\n\t--color-submit-btn-bg: #50C878;\n\t--color-submit-btn-text: #ffffff;\n\t--color-error: #ea1f30;\n\t--color-required: #ff6d5a;\n\t--color-clear-button-bg: #7e8186;\n\t--color-html-text: #555;\n\t--color-html-link: #ff6d5a;\n\t--color-header-subtext: #7e8186;\n\n\t/* Border Radii */\n\t--border-radius-card: 8px;\n\t--border-radius-input: 6px;\n\t--border-radius-clear-btn: 50%;\n\t--card-border-radius: 8px;\n\n\t/* Spacing */\n\t--padding-container-top: 24px;\n\t--padding-card: 24px;\n\t--padding-test-notice-vertical: 12px;\n\t--padding-test-notice-horizontal: 24px;\n\t--margin-bottom-card: 16px;\n\t--padding-form-input: 12px;\n\t--card-padding: 24px;\n\t--card-margin-bottom: 16px;\n\n\t/* Dimensions */\n\t--container-width: 448px;\n\t--submit-btn-height: 48px;\n\t--checkbox-size: 18px;\n\n\t/* Others */\n\t--box-shadow-card: 0px 4px 16px 0px var(--color-card-shadow);\n\t--opacity-placeholder: 0.5;\n}"
+        }
+      },
+      "type": "n8n-nodes-base.formTrigger",
+      "typeVersion": 2.5,
+      "position": [
+        -272,
+        -32
+      ],
+      "id": "c8d1395b-c971-4615-a4ec-bddd06d6435d",
+      "name": "Scholarship Application",
+      "webhookId": "e46e705d-9f53-4d84-9967-697d4c810470"
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose",
+            "version": 3
+          },
+          "conditions": [
+            {
+              "id": "900fed93-37ea-4e20-9e30-f12c99bc9841",
+              "leftValue": "={{ $json.Status }}",
+              "rightValue": "Int'l",
+              "operator": {
+                "type": "array",
+                "operation": "contains",
+                "rightType": "any"
+              }
+            },
+            {
+              "id": "1f098460-14ec-47a5-8abf-f0bfa8de0c69",
+              "leftValue": "={{ $json['Library Experience/Intern'] }}",
+              "rightValue": "6-1yr",
+              "operator": {
+                "type": "string",
+                "operation": "equals"
+              }
+            },
+            {
+              "id": "7d1028a7-1aca-4be8-8736-82968574683c",
+              "leftValue": "={{ $json.CGPA }}",
+              "rightValue": "4.0-5.0",
+              "operator": {
+                "type": "string",
+                "operation": "equals"
+              }
+            }
+          ],
+          "combinator": "and"
+        },
+        "looseTypeValidation": true,
+        "options": {}
+      },
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.3,
+      "position": [
+        144,
+        -32
+      ],
+      "id": "fab5c097-20cf-4bb5-8d21-bc44aa25f464",
+      "name": "Sorting"
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "value": "17RVpn1pWxIhPjpqoRS8h-QJGyrIRHXre2ChbRwH8Dcg",
+          "mode": "list",
+          "cachedResultName": "Scholarship Application",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/17RVpn1pWxIhPjpqoRS8h-QJGyrIRHXre2ChbRwH8Dcg/edit?usp=drivesdk"
+        },
+        "sheetName": {
+          "__rl": true,
+          "value": "gid=0",
+          "mode": "list",
+          "cachedResultName": "Hot",
+          "cachedResultUrl": "https://docs.google.com/spreadsheets/d/17RVpn1pWxIhPjpqoRS8h-QJGyrIRHXre2ChbRwH8Dcg/edit#gid=0"
+        },
+        "columns": {
+          "mappingMode": "defineBelow",
+          "value": {
+            "Time stamp": "={{ $json.submittedAt }}",
+            "First name": "={{ $json['First Name'] }}",
+            "Other name": "={{ $json['Other Name'] }}",
+            "Last name": "={{ $json['Last Name'] }}",
+            "Gender": "={{ $json.Gender }}",
+            "suffix": "={{ $json.Suffix }}",
+            "nationality": "={{ $json.Nationality }}",
+            "email": "={{ $json['Email address'] }}",
+            "mobile number": "={{ $json['Mobile Number'] }}",
+            "address": "={{ $json['Residential Address'] }}",
+            "country": "={{ $json['Country of Residence'] }}",
+            "applicant": "={{ $json['Applicant/Student'] }}",
+            "status": "={{ $json.Status }}",
+            "Lib.Experience": "={{ $json['Library Experience/Intern'] }}",
+            "CGPA": "={{ $json.CGPA }}"
+          },
+          "matchingColumns": [],
+          "schema": [
+            {
+              "id": "Time stamp",
+              "displayName": "Time stamp",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "First name",
+              "displayName": "First name",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Other name",
+              "displayName": "Other name",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Last name",
+              "displayName": "Last name",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Gender",
+              "displayName": "Gender",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "suffix",
+              "displayName": "suffix",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "nationality",
+              "displayName": "nationality",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "email",
+              "displayName": "email",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "mobile number",
+              "displayName": "mobile number",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "address",
+              "displayName": "address",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "country",
+              "displayName": "country",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "applicant",
+              "displayName": "applicant",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "status",
+              "displayName": "status",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "Lib.Experience",
+              "displayName": "Lib.Experience",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            },
+            {
+              "id": "CGPA",
+              "displayName": "CGPA",
+              "required": false,
+              "defaultMatch": false,
+              "display": true,
+              "type": "string",
+              "canBeUsedToMatch": true
+            }
+          ],
+          "attemptToConvertTypes": false,
+          "convertFieldsToString": false
+        },
+        "options": {}
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        352,
+        -128
+      ],
+      "id": "606dc513-0d3c-4687-9e94-6e08f0b4f71e",
+      "name": "Eligible",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "lEJ4yUJHnNB8hTdc",
+          "name": "Google Sheets account 2"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "mode": "list",
+          "value": ""
+        },
+        "sheetName": {
+          "__rl": true,
+          "mode": "list",
+          "value": ""
+        }
+      },
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        352,
+        64
+      ],
+      "id": "5a2cf8e6-850e-4db6-8b68-8daa717aca2a",
+      "name": "Non eligible",
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "id": "lEJ4yUJHnNB8hTdc",
+          "name": "Google Sheets account 2"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.2,
+      "position": [
+        528,
+        -192
+      ],
+      "id": "774302d9-b6b3-4db5-8cd2-2e4b926f6ed4",
+      "name": "Eligible message",
+      "webhookId": "2555fdba-a297-47f5-a77c-d819e5621282"
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.2,
+      "position": [
+        528,
+        128
+      ],
+      "id": "a555c1bd-160d-41fd-acb5-8898096306e7",
+      "name": "Non Eligible message",
+      "webhookId": "2555fdba-a297-47f5-a77c-d819e5621282"
+    },
+    {
+      "parameters": {
+        "options": {}
+      },
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.2,
+      "position": [
+        768,
+        -32
+      ],
+      "id": "0b2b3653-ee64-4d30-bc0b-6f54cf48fe1a",
+      "name": "Faculty Head Notification",
+      "webhookId": "2555fdba-a297-47f5-a77c-d819e5621282"
+    }
+  ],
+  "connections": {
+    "Edit Fields": {
+      "main": [
+        [
+          {
+            "node": "Sorting",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Scholarship Application": {
+      "main": [
+        [
+          {
+            "node": "Edit Fields",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Sorting": {
+      "main": [
+        [
+          {
+            "node": "Eligible",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Non eligible",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Eligible": {
+      "main": [
+        [
+          {
+            "node": "Eligible message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Non eligible": {
+      "main": [
+        [
+          {
+            "node": "Non Eligible message",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Eligible message": {
+      "main": [
+        [
+          {
+            "node": "Faculty Head Notification",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Non Eligible message": {
+      "main": [
+        [
+          {
+            "node": "Faculty Head Notification",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1",
+    "binaryMode": "separate",
+    "availableInMCP": false
+  },
+  "staticData": null,
+  "pinData": {
+    "Edit Fields": [
+      {
+        "json": {
+          "First Name": "Idowu",
+          "Other Name": "Keji",
+          "Last Name": "Ayilara",
+          "Gender": "Female",
+          "Suffix": [
+            "Ms"
+          ],
+          "Nationality": "Nigerian",
+          "Email address": "kimhandel31@gmail.com",
+          "Mobile Number": 2347047210456,
+          "Residential Address": "1,Ayodele street, Nigeria",
+          "Country of Residence": "Nigeria",
+          "Applicant/Student": "Fresh",
+          "Status": [
+            "Int'l"
+          ],
+          "Library Experience/Intern": "6-1yr",
+          "CGPA": "4.0-5.0",
+          "submittedAt": "2026-02-04T10:21:22.595+01:00"
+        },
+        "pairedItem": {
+          "item": 0
+        }
+      }
+    ],
+    "Eligible": [
+      {
+        "json": {
+          "Time stamp": "2026-02-04T10:21:22.595+01:00",
+          "First name": "Idowu",
+          "Other name": "Keji",
+          "Last name": "Ayilara",
+          "Gender": "Female",
+          "suffix": [
+            "Ms"
+          ],
+          "nationality": "Nigerian",
+          "email": "kimhandel31@gmail.com",
+          "mobile number": 2347047210456,
+          "address": "1,Ayodele street, Nigeria",
+          "country": "Nigeria",
+          "applicant": "Fresh",
+          "status": [
+            "Int'l"
+          ],
+          "Lib.Experience": "6-1yr",
+          "CGPA": "4.0-5.0"
+        },
+        "pairedItem": {
+          "item": 0
+        }
+      }
+    ]
+  },
+  "triggerCount": 0,
+  "meta": {
+    "templateCredsSetupCompleted": true
+  }
+}
